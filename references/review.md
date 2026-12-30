@@ -1,81 +1,63 @@
-# 独立双评：每个方向三篇，两个独立判断
+# Journal Review: Independent Editorial and Referee Assessment
 
-## 七项一级审查维度
+## Workflow
 
-以这七项组织审稿意见、报告和综合判断。每项写“判断｜稿件位置与可核依据｜主要问题｜修订或补证动作”。细项只放在所属栏目，不另列为并行的一级维度；复合问题可交叉引用，不重复扣分。
+1. Freeze the current manuscript, manuscript type, target journal/level, source data and supplementary material, and authorized scope. Review-only tasks must not modify or submit the manuscript. Read [journal-specific levels and component-by-component checklist](journal-review-levels.md) before issuing any grade or decision. Do not use this journal rubric for MCM/ICM; route competitions to the separate contest-review module.
+2. **Audit integrity and data first.** Check provenance, permissions, ethics and accurate author/AI disclosures; inspect every relevant record, transformation, calculation, experiment, theorem, figure, table, reference and main claim where access permits. Distinguish verified raw records, independent recomputation, internal consistency only, and missing evidence. Record unavailable materials and affected conclusions; absence alone is not proof of misconduct. No higher or lower tier can waive a substantive integrity, correctness, or evidence blocker. Observe R01–R08 and R09–R18 in the global quality workflow.
+3. Carry out a cold read, editorial desk screening, comprehensive independent referee review, targeted falsification, comparison to same-field publications, and final adjudication. Keep these outcomes distinct. The section-level checklist is compulsory, including title, abstract, introduction, related work, method, results, discussion, conclusion, figures, tables, mathematical notation, references, declarations, supplementary files and final PDF layout. Log every individual artifact; assess not merely a representative subset.
+4. Return an evidence-anchored matrix by requested level and component. A manuscript-level decision must follow documented findings, never a target score. Apply the rules of the specific journal first; tiers are internal benchmarking hypotheses, not official article grades or acceptance probabilities. Default reports in Chinese unless requested otherwise. Instructions are in English.
 
-| 一级维度 | 核心问题 | 二级指标 |
+## Seven primary review dimensions
+
+Use these dimensions for the final narrative; section checks, red lines, and review stages are operational subchecks, not extra primary scoring dimensions.
+
+| Dimension | Critical question | Evidence to inspect |
 |---|---|---|
-| **学术价值** | 值不值得研究？ | 问题的重要性、缺口的实际后果、理论或实践价值 |
-| **原创性** | 是否产生了新知识？ | 与最接近研究的差异、真实新增、创新反证、复现与原创的界线 |
-| **正确性** | 理论、方法与推理是否成立？ | 严谨性与科学性、假设、定义、设计、推导、对照与适用条件 |
-| **可信性** | 数据、证据与结论是否可信、可核验？ | 真实性、可复现性、来源质量、实测与模拟的边界、结论证据强度 |
-| **完整性** | 研究论证是否充分、闭合？ | 逻辑性、问题至结论的证据链、必要对照与反例、摘要到正文及图表的一致性 |
-| **可读性** | 读者能否准确理解？ | 独立顺序冷读、概念定义、信息出现顺序、语言、图表可读性与实际排版 |
-| **适配性** | 是否值得目标期刊发表？ | 读者群、范围、稿型、证据层级、同刊相关已发论文与定位 |
+| Academic value | Is the problem worth solving? | Importance, consequences of the gap, theoretical/practical relevance |
+| Originality | What knowledge is genuinely new? | Closest work, substantive delta, counterexamples to novelty, justified replication |
+| Correctness | Do the theory, design, and reasoning hold? | Assumptions, definitions, proofs, analyses, controls, conditions |
+| Credibility | Can the evidence and conclusions be trusted and independently checked? | Provenance, source quality, reproducibility, measurement/simulation distinction, claim strength |
+| Completeness | Is the argument sufficiently closed? | Logical chain, necessary controls and counterexamples, abstract/body/figure consistency |
+| Readability | Can the intended reader understand accurately? | Sequential cold reading, definitions and information order, language, figure and layout clarity |
+| Fit | Is the manuscript suitable for the target? | Scope, readership, article type, evidence standard and actual comparable publications |
 
-独立冷读、编辑初筛、专家复核、反证、对标及外审校准是执行步骤；R00、R01–R18 等是执行门槛或检查项；均不新增一级维度。八维百分制仅作完成度的附表，有需求时沿用，不替代上述七项结论，不设七项权重、不把百分制映射成分区。综合结论分别列出研究价值、当前完成度和目标刊匹配；红线不因其他栏目表现好而解除。
+Do not double-deduct correlated issues. Report research value, current completion, and target fit separately. Numerical completion rubrics are auxiliary only; do not convert them to tier or acceptance. The same red lines apply at every tier.
 
-## 组卷与核验
+## Comparison set and source verification
 
-1. 锁定本轮待评版本、稿型、授权范围与目标。每个项目单独成组，别把不同项目的自稿彼此排名。区分质量标尺与拟投门槛：可按中科院二区要求对标，同时另评四区或普刊的选题契合、读者价值和稿型。两套判断都要求数据真实、结论可支持。
-2. 仅在用户要求三稿对标时加入同方向真实论文各一篇；默认中科院二区、三区用于该类普通 SCI 对标，目标为 Nature/Science 则对照同方向主刊，中文刊按约定核心/普刊；竞赛模式按同年同题可读的获奖作品核对，不能用 CAS 分区替代竞赛等级。单稿审查无需强行组三稿。先匹配问题、研究设计、验证层级和稿型，再看刊物。理论短文不因没有现场试验自动扣分；一篇工程实证也不能只凭数值算例主张实机效果。
-3. 核对出版社题录、DOI 或稳定链接、全文与更正撤稿情况。单列分区体系、版本年份、大类及小类名称和分区、使用哪一类、核验来源与日期。优先同版同口径，转载须标明，未核实写“候选，分区待核”，不得以 JCR、SJR 或影响因子替代中科院分区。中文核心写明目录体系与版次。分区是期刊属性，不给论文预加分。
-4. 争取三篇可合法读取的全文及必要补充材料。缺全文先更换等效参照；仍缺时保留自稿完整双评分，参照仅列可核实观察。三稿均有足够证据的维度可按原始共同满分作部分比较；缺项记“不可评”，不补零、不估算、不折算百分制、不编完整排名。仅见摘要不能评正文方法或图表。全文可读但论文自身缺必要证据，属于实质问题，不按“不可评”掩盖。
+- Review a single manuscript by itself unless multi-paper benchmarking is requested. For a three-paper comparison, use two legally accessible, genuinely same-topic, comparable design/validation/article-type papers; default CAS Zones 2 and 3 for that particular comparison, or use the requested levels. For flagship targets compare flagship work; for Chinese core versus regular compare the appropriate journals. Compare specific contribution and evidence rather than reputation. Pure theory does not require field experiments; an engineering claim of hardware performance cannot rely solely on simulation.
+- Check publisher metadata, DOI or stable URL, corrections/retractions, full text and needed supplementary materials. State classification system, year, major/minor field, chosen category, source and verification date. Unknown tiers remain unverified; never substitute JCR/SJR/IF for historical CAS categories. Chinese core categories require the actual list and edition.
+- Obtain full texts lawfully; replace inaccessible comparator with an equivalent when possible. If full evidence is missing, record unavailable dimensions; compare only mutually assessable raw dimensions and never assign zeros, extrapolate totals, fabricate rankings or review an unseen section from an abstract. A missing essential argument inside an available full paper is a substantive flaw, not "not assessable."
 
-## 执行两次独立评审
+## Independent review
 
-跨专家交接、冻结版本、保留冲突证据和总控裁决读[阶段总控](stage-control.md#专家交接不是验收)。独立读稿期间不得共享旧评、作者说明或彼此判断；分歧不通过平均分抹平。
+Read [stage control](stage-control.md#专家交接不是验收) for frozen versions, expert handoffs, conflicting evidence and final adjudication; a handoff is not acceptance.
 
-修稿者可自检，但不算独立评审。评审须在不带写稿上下文、作者辩护、目标分数或其他评审意见的新上下文，从假设、方法、证据与结论重新判断；分别封存意见后才汇总。
+- Create anonymized copies with randomized identifiers/order and a private custodian mapping. Remove author names, institutions, journal identifiers, metadata and tier hints where possible, retaining citations needed for verification. Preserve the original. Disclose imperfect masking due to self-citations, formatting or public sources.
+- Use two independent complete reviews by default (more if requested and available). Each reviewer receives the same artifacts and rubric in a fresh context without author explanations, target scores, prior reviews, identity mapping or the other review. For three-paper comparison each reads all three. Different reviewers may have different emphases but must each examine the entire paper and same minimum checklist. Use the actual authorized model and effort; when unavailable report single/missing reviews instead of inventing independence. Do not treat AI agents as human experts.
+- Seal the raw decisions before unmasking or aggregation. A reviser may self-check but cannot count as an independent reviewer. Resolve factual disagreements against exact pages, calculations and primary records; retain original judgments, alternatives and unresolved uncertainty. Do not average away a fatal defect, choose favorable reruns or reroll until a desired decision.
+- Each comment must include component/item ID, page/section/figure/table/equation, observed fact, why it matters for the claim/target, minimum repair or verification, and acceptance test. Separate blockers, major substantive concerns, minor local issues and presentation defects.
 
-- 建立只供汇总者保存的映射表。对评阅副本去除署名、单位、刊名、版头、文件元数据和分区提示，保留技术内容与核查所需的引文线索。用随机代号并分别打乱顺序；原文件不变。可从自引、版式或公开检索识别身份时据实报告遮蔽程度。
-- 每组每轮为 A、B 分别开全新且不带前序评分的上下文，使用用户指定且实际可用的模型与强度。独立双评时两人均独立读并评完整目标稿；有三稿对标任务时均评全部三篇，不分工为“一人看自稿、一人看参照”。给相同证据、量表与任务，不泄露哪个是自稿、目标分、另一人意见或改稿团队的倾向。先锁定双方原始结果，再揭示身份、核查来源并汇总。同一模型不同上下文是两次独立模拟，不是两位真人外审；不能独立执行时标出单评或缺评。
-- 要求每篇先独立按标准给分，再组内排序。每项判断附页码、节、公式、表格或核查记录；区分已核、复算、引用转述和待证。回算关键数字、检查对照与样本选择、时序泄漏、计量单位、不确定性和图表一致性，核实引用是否支持具体论点。
+## R00: Reader perspective and cognitive independence
 
-## R00：读者视角与认知独立性
+Read the frozen text plus formal appendices in order, with only normal domain knowledge. No author briefing, internal notes, prior comments, scores or later explanations may fill gaps in the first reading. Record location, what the paper explicitly says, what is inferred and what is missing. Recovering an explanation later does not erase the earlier comprehension break.
 
-R00 是审稿有效性的前置门槛，不计入百分制，不改变 R01–R18。正式整稿交付前必须进行信息隔离的顺序冷读。允许使用该学科的公认基础知识，不能从作者额外解释、历史讨论、内部材料、旧分数或其他审稿意见补出正文没讲的内容。
+Ask the independent reader to restate the question, motivation, method, primary findings, contribution and exact supporting evidence. Assess external-context dependence, information-order errors, missing rationale, unclear figures/equations, inferential jumps, and failures of restatement. A critical comprehension break, unsupported conclusion or irresolvable semantic disagreement blocks release. Context contamination invalidates the review, not the paper; repeat in a fresh context if possible. Specialist and adversarial checking may use appropriate verification records only after the initial cold-read log is sealed; do not retroactively edit the log. Never delete real boundaries or negative results for apparent fluency.
 
-1. 用冻结的当前稿和正式随稿附录建立独立上下文。普通同行只用稿件做顺序冷读，不先打分；同方向专家再核查贡献、方法与论证；批判性审稿人查证据缺口、反例、冲突和外推。后两类在冷读记录封存后才可取必要核验材料，不反向修改首次记录。不同视角不得先交换结论，写作者不充当独立读者。
-2. 随实际阅读顺序记录“位置｜论文明确说了什么｜我推断了什么｜尚缺什么”。标题辨对象；摘要问问题与主要发现；引言问研究动机和旧方法缺口；方法问何以采用及如何实施；式和图表问变量定义、比较与用途；结果和讨论问证据、解释和适用条件；结论问新增知识。后文能解释也不能消除前文已发生的认知断点。
-3. 不靠作者解释，用自己的话复述问题、动机、方法、主发现、各自的证据和贡献，并指正文或正式附录位置。R09 的六项操作检查是：外部背景依赖、信息顺序失当、方法理由缺失、图表公式目的不明、推理跳步、读者无法复述。局部措辞问题与核心理解失败分别标注。
-4. 依靠作者额外背景、读到关键点时缺解释、补推理才能理解、核心问题/做法/贡献复述不出、关键证据与结论脱节、实质分歧无法由原文消除，都不能放行。若评审提前得知作者意图或旧评语，则是审稿过程失效，另开独立上下文重做；不能把无效冷读归咎于稿件。若文本确有断点，修稿后以新独立冷读复检，不向读者补讲答案。无法独立执行就标“未验证”，不判小修、接收或可交付。可读性不能以删技术条件和负结果为代价。
+## Editorial and referee decisions
 
-## 模拟初筛与期刊对标
+Use [editorial screening](editorial-screen.md), [tier and section review](journal-review-levels.md), then [external calibration](external-review-calibration.md). The desk editor assesses scope, article type, contribution, readership and visible evidence; the referee assesses substantive validity and required changes. Give both decisions for each requested level; if desk rejection is indicated, label any hypothetical referee recommendation conditional on external review. Acknowledge limits where the actual journal is unspecified.
 
-先查数据与学术诚信，再按[期刊各级独立评判标准](journal-review-levels.md)分别给出编辑决定及审稿人建议。美赛评审只用[独立美赛奖级评审](mcm-review.md)，不套用以下期刊裁决。
+For each component use **Pass / Major deficiency / Minor deficiency / Not verified / N/A (reason)**, with separate academic-integrity blockers and evidence locators. A mandatory item cannot pass without evidence. Reject, major revision, minor revision and accept refer to the level-specific verdict, not the quality of typesetting alone. A minor revision must leave the main analysis and claims intact. An accept recommendation means applicable substantive issues are closed; weak acceptance can be marked “Accept* (minor changes remain)” only if supported. All outcomes are simulations.
 
-期刊正式组卷和交付报告须区分读者冷读、模拟编辑初筛、专家独立审查、期刊对标。美赛仅做赛题完成度、证据与建模质量及阅读检查，不使用期刊编辑决定、CAS分区或录用率评价竞赛。按[编辑检查表与双尺度报告](editorial-screen.md)记录；稿件完成分数不换算期刊分区。
+## Optional scoring and escalation
 
-## 评分与裁决
+Historical five-dimensional completion scores: contribution 20, methods/reasoning 30, evidence/reproducibility 25, language/argument 15, figures/references 10. Use the [eight-dimensional completion scale and research-type gates](quality.md) for new comparisons; use the historical five-dimensional scale only for comparable legacy rounds or when expressly requested. Do not mix scales within a group or reinterpret old scores. Each reviewer reports item scores, raw total, recommendations and rank if requested; average actual totals, order by unrounded mean, tie equal totals and report signed differences. Verify arithmetic and item mapping. If evidence is limited, do not provide a numerical total that implies complete review.
 
-新一轮默认采用 [八维百分制及稿型门槛](quality.md)。下表是仅用于延续历史可比性的旧版五维量表；如需比较旧分，整个对照组使用同一版量表，不混算。
+No clearance with incorrect proofs, leakage, major citation conflict, missing pivotal provenance, or claims requiring re-estimation. Decide whether to narrow the claims, repair the evidence or redo the study. Neither a high score nor repeated model agreement overcomes those gates.
 
-| 维度 | 满分 | 判断重点 |
-|---|---:|---|
-| 创新与贡献 | 20 | 相对最近同题工作的新增认识，实际解决的问题 |
-| 方法与推理 | 30 | 假设、识别、证明、对照、消融、稳健性与替代解释 |
-| 证据与可核验性 | 25 | 来源、样本、原始记录、可复算性及外推边界 |
-| 语言与论证 | 15 | 结构、术语、摘要结论一致性、负结果表达 |
-| 图表与引文 | 10 | 可读性、数图一致、文献真实及引证贴合 |
+## Re-review and deliverables
 
-- 各项直接按上限计分，合计 100，不再乘权重。逐篇列 A/B 各项原分、总分、建议及名次；均分为两人总分之和除以二。列自稿相对两篇参照的有符号分差与主要分项差，按未舍入均分排序，同分并列。保留两人的异议，不用均分抹掉硬伤。
-- 检查加总、身份映射、意见和分数是否对应。双方对核心事实或是否大修有分歧时，回到原页和原数据裁决，记录原判断与依据。无法裁定就列为待核，不通过重抽评审挑高分。
-- 将每条意见写为“位置 → 可核事实 → 对结论的影响 → 最小修改或补实验 → 验收方法”，按阻断、重要、文字排版分级。区分现有材料能修与确需新增记录的事项。例如，汇总表能复算不等于找到了逐次日志；联合改变四个参数不能隔离单参数效应；区间跨零并非错误，主张稳定获益才需要修正。
-- 接收或小修指核心结论已成立，剩余工作不改变主要分析。缺关键原始依据、错误证明、泄漏、核心结论需重估或重大引证冲突，均阻断放行；先说明应补证、收窄主张还是重做。高分不能冲抵这些问题。模拟分数不代表真实外审、录用概率或免于编辑初筛。
-
-## 反证和真实意见校准
-
-保留综合双评，必要时增加不同职责的专项反证，不用多模型一致替代独立证据。收到真实意见后，按[内外审校准流程](external-review-calibration.md)核对实际投稿版与冻结内审，并在原投稿批次的 Submission.md 追加对照。
-
-## 复审与交付
-
-仅审稿时不改稿。获准迭代后在新轮副本逐条处理，复审用新上下文、新代号，按约定轮换参照；记录换稿及可比性变化，避免将对照变弱当成进步。独立评分完成后再对照上一轮问题逐项销号。两评均小修或接收、首次阅读门槛通过、其他阻断项已解决、语言和数据来源、文献及图像核验通过，方可列为可交付；实质改动后重新双评。缺证时列明尚缺哪份记录及其影响，停止无效刷分。
-
-汇总时先放每组“三稿对照表”，再给关键分差、原始意见、修订与核验清单、参照及分区依据。多项目报告按方向分节，保持稿件私密，不向外部评审服务传原稿，不把交付当成投稿授权。
-
-## 放行判断：读者能否理解、证据能否核验
-
-- 在冷读门槛后检查全文的主张顺序：段落都流畅但连不到核心问题、删除连接词就不能推出结论、把主证据和旁证并列堆放，都按真实断点提出修改。必要时核对术语是否符合学科常用定义，不用术语密度、过度正式或检测器分数推断 AI 作者身份；尊重作者和非母语作者的自然语气。
-- 数据、方法或引用有重大疑点时，要求核查实际配置、日志、原始记录、绘图源及原文与具体论点的对应关系，不以成稿外观、书目数量、已运行或模型共识放行。没有流程产物时明确哪些判断未验证，并把作者能否解释问题、证据与局限列为交付检查，不冒称作者已经确认。
+- Review without editing unless authorized. When revision is authorized, work on a new version. After substantive changes repeat independent full review with fresh context; log comparator changes instead of weakening benchmarks. Resolve previous comments against evidence, not target scores.
+- Release only after applicable integrity, data, reader, language, reference, figure/table, cross-reference and final layout checks pass; independent reviewers must support minor revision or acceptance if claiming the manuscript is ready for final handoff. Inability to verify remains explicit. Review readiness is not permission to submit.
+- Report one grade-by-grade decision table, a section-by-section table with evidence and repair tests, priority issues, actual peer-review/comparator basis if applicable, reviewer disagreements and the best-fit target. Preserve privacy and actual submission history; do not share manuscripts externally.
