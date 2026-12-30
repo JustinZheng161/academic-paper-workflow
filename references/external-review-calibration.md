@@ -1,16 +1,14 @@
-# 内审反证与真实外审校准
+# Internal Falsification and Calibration Against External Review
 
-完整流程按六层记录：独立冷读 → 模拟编辑初筛 → 专家综合审查 → 专项反证 → 同方向对标 → 收到真实编辑或外审后反向校准。前五层是内部模拟，不等于真实结果；最后一层没有真实决定时记“暂无”，不阻止合法的投稿准备。
+Record six stages: independent cold read → simulated editor screening → complete independent expert assessment → targeted falsification → same-field benchmarking → calibration against a genuine decision when received. The first five are simulations; the sixth is unavailable until an actual decision exists and need not block lawful submission preparation.
 
-## 分工不是独立性的替代品
+Keep full independent review by each reviewer; seal opinions before comparing. Additional targeted roles may include: A ordinary field reader; B editor fit and value; C methods/theory specialist; D data and experimental evidence; E novelty falsification and rejection rationale. Do not confuse different roles with independent complete review. Disclose shared models or exposed context; AI outputs are not human reviewers or independent validation. Search closest primary literature, technical requirements, counterexamples and alternative explanations before claiming sufficient innovation or real feasibility. Identify raw evidence checked, independent recalculation, internal consistency only, or missing records.
 
-保留原有独立综合评审；同批评审各自评完整组，先冻结意见。需要排查共同盲区时另设专项：A 普通同行冷读、B 编辑适配与价值、C 专业方法与理论、D 数据实验和证据、E 创新反证及拒稿理由。有共同模型或上下文暴露时如实写明局限，不把五次模型判断写作五位领域专家或五次独立验证。对反证先找最接近原始研究、可查的实际技术条件与规范、反例或替代解释；只凭模型的领域记忆或作者自己的比较，不能判创新充分或工况可行。明确区分原始记录已核、算法重算通过、仅自洽、原件缺失。
+## Calibrate on a genuine decision
 
-## 收到真实意见后定向校准
+1. Anchor to the actual submitted version plus frozen prior simulation. Record version differences first; do not retrospectively manufacture predictions.
+2. Append to the existing submission-batch Submission.md, not a separate parallel log: manuscript/version | desk decision or formal review | actual comment and original location | matching internal comment/evidence | missed issue, error, over/underestimation, difference in preference or lack of information | improved check and validation plan. Keep original correspondence private in Review/ or Correspondence/.
+3. Separate factual errors, scope, evidence threshold, expression gaps and expert disagreements. When no reason is provided, explicitly report no reason disclosed; do not infer novelty or scope failure solely from rejection. Better writing and graphics can improve completion without increasing the scientific contribution.
+4. Convert generalizable missed issues into explicit checks; preserve counterexamples. Validate the changed rule on another comparable manuscript not used to create it. Mark untested changes as unverified; small samples or different article types do not establish general improvement.
 
-1. 以实际提交的版本和此前冻结的模拟意见为锚点；稿件版本不同先记录差异，未冻结的旧结论不得事后补装为预测。
-2. 在该批次原有 `Submission.md` 追加对照，不新建并行日志。逐条记 `稿号/版本｜编辑初筛或正式外审｜真实意见及原件位置｜对应内审意见和依据｜漏判/误判/高估/低估/偏好差异/信息不足｜改进检查与验证计划`。意见与原件仍归在期刊批次的 `Review/` 或 `Correspondence/`；不公开私有邮件。
-3. 回到原始证据区分客观错误、期刊范围、证据门槛、表达缺口和审稿人判断差异。编辑未给理由就记“拒稿原因未披露”，不凭拒稿倒推出创新差或期刊不适配。内审结构和图版变好可提高完成度，不能写成贡献变了。
-4. 仅将可泛化漏判改成明确规则，保留失败反例；用另一篇同类型且未用于制定规则的可评稿验证是否减少漏判和误伤。未完成验证标“待验证”；样本少或不同稿型不能宣称普遍改善。
-
-把 A01–A10 作为复核提示，不改论文红线或评分权重：A01 不替作者补内容；A02 遮蔽归属和用户预期；A03 冻结前不读旧分；A04 不把润色当创新；A05 不把重复自评当独立；A06 关键专业判断有出处；A07 复杂性不加分；A08 主动找创新反例；A09 总分不盖硬伤；A10 收到真实意见后做对照并验证修订。只报告可见证据，不将盲区分析冒称历史统计结论。
+A01–A10 reminders, not new weights: do not supply missing author explanations; mask attribution/user expectations; seal judgments before old score access; editing is not innovation; repeated self-review is not independent; cite sources for key specialist claims; complexity earns no automatic points; seek novelty counterexamples; totals never cancel blockers; use actual decisions for validation. Report observed evidence only, not invented historical statistics.
