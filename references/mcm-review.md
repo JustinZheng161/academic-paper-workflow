@@ -1,29 +1,56 @@
-# 美赛 MCM/ICM 独立评审与奖级对标（不适用期刊）
+# MCM/ICM Contest Review and Award Benchmarking (Not Journal Review)
 
-## 统一原则与执行顺序
+Use this module only for MCM/ICM contest preparation, practice and authorized retrospective evaluation. Follow the rules and AI-use/disclosure requirements applicable to the actual contest year, including independent work. Never apply CAS journal divisions, editorial screening or accept/revise verdicts to contest entries.
 
-先核实当届 COMAP 规则、题意和逐问覆盖，检查数据真实与许可、公式计算、假设来源、模型验证、图表交叉引用、原创与 AI 使用披露；不能用美观或总分抵销关键错误。按原题的全部任务逐一检查问题分析、模型建立、求解、验证、解释、形成可实施建议（仅在题目需要时）。模拟评审仅读稿时，不自动改初稿；正式赛事不得忽略参赛及独立作业规则。
+## Evidence and contest integrity first
 
-## 各奖级判定（内部对标）
+Freeze the problem statement, current solution report and relevant authorized evidence. Check all subquestions and deliverables; data provenance and permission, assumptions, formulas and computations, model validation, figures/tables/citations, originality and factual AI disclosure. Identify unverified evidence rather than granting a pass. Do not equate missing records with proven misconduct. No polishing, impressive model, score or award target excuses a wrong solution or an eligibility/integrity violation. A review-only task does not edit or submit the report.
 
-| 奖级 | 典型达到的内容与证据 | 尚未升到下一档的原因 |
+## Independent award-level expectations
+
+| Level | Internal benchmarking evidence | Why the work may not reach the next level |
 |---|---|---|
-| S | 有效参赛并围绕题目开展实际求解，能呈现方法与相应结果 | 模型或论证尚浅、未充分验证、题目子任务处理不足 |
-| H | 高于平均的建模与分析，逐项回应要求，关键方法有依据，结果基本可信且可读 | 假设、比较、分析深度或结果解释仍不够突出 |
-| M | 多方面优秀，各问衔接清楚；模型选择和验证充分，主要结果可信，论文结构清晰 | 尚缺显著区别于同题强作的洞察、解决策略或综合表达优势 |
-| F | 具有最终评审竞争力，题意抓取、模型和论证、验证及沟通表现突出；独立冷读无关键断点 | 是否达到同题最卓越水平仍依赖实际竞争稿和评委；无法仅凭单稿确认 |
-| O | 综合卓越；洞察、证据与表达形成闭环，重要发现/方法或策略针对真正核心矛盾，结论有充分支撑 | 不保证获奖；只有真实竞赛评委在相对竞争中形成最终决定 |
+| S (Successful Participant) | Valid effort, addresses basic contest tasks with actual modeling and communicates results | Important subquestions, rationale, validation, or explanation may be incomplete |
+| H (Honorable Mention) | Above-average sound modeling; clear response to task requirements, defensible approach and reasonably supported results | Assumptions, comparisons, validation, depth or interpretation not sufficiently strong |
+| M (Meritorious) | Excellent in multiple aspects; coherent treatment of tasks, appropriate model choice and validation, clear empirical/theoretical evidence and communication | Lacks clearly exceptional problem insight or complete competitive strength |
+| F (Finalist) | Exemplary report with a standout solution approach, strong evidence and reader-facing communication; competitive for the final review round | True award depends on comparison against other entries and official judges |
+| O (Outstanding) | Exceptional overall: insight, evidence and communication close the decision chain; identifies the core challenge and produces consequential, defensible findings or solutions | No single paper can guarantee O; relative competition and actual judging determine outcome |
 
-等级不是固定分数段或官方逐项权重；S/H/M/F/O 不是所有可能的状态。未完成、违反规则、证据有实质问题时另标「不合格风险／待核验」，不可机械判 S。以当前官方描述和真实同题获奖论文校准，避免把奖级当作模型能力的唯一因果归因。
+Not an official weighted rubric or fixed score range. S is not a catch-all for invalid submissions: distinguish Unsuccessful/Disqualification risk, incompleteness and unverified work as applicable. Use actual COMAP descriptions and comparable same-year same-problem award papers when legally accessible. Do not infer award causality solely from graphs or award labels.
 
-## 美赛 O 奖核心评判标准（独立模拟评审）
+## O-level core: Insight × Evidence × Communication
 
-核心：**洞察 × 证据 × 表达**。O 不是模型复杂度、算法数量、图表数量或格式精美的奖励，而是相对于同题其他方案的综合卓越表现。以下是内部对标与训练规则，不是 COMAP 官方量化评分或获奖保证。
+- Insight: each question's real problem, controllable decisions, variables, constraints and objectives; do not assume away hard parts. Seek meaningful mechanisms, conditions, trade-offs or non-obvious decisions. Simpler valid models can beat unnecessary complexity; no compulsory novel algorithms.
+- Evidence: truthful source and reproducible computation; distinguish real data, public data, simulation and assumptions. Appropriate comparisons, meaningful validation, sensitivity and failure conditions; if independent validation is absent, say so. Key claims must map to actual proof, results, or figures/tables.
+- Communication: summary gives direct task answers, contributions, meaningful numerical results or exact theoretical result, and concrete decisions. Organize question→assumptions→model→solution→validation→interpretation→recommendation; state uses, trade-offs and conditions. Accurate notation, units and crossrefs; every graph must have information value. No decorative complexity, inflated claims or defensive repetition that obscures findings.
 
-- **洞察**：逐问识别真正的现实矛盾、关键变量、目标与约束；不能通过假设回避难点。判断是否揭示有价值的机制、临界条件、权衡关系或非显然决策。模型以解决问题为准，简单有效优于复杂堆砌；不强求原创算法。
-- **证据**：优先审数据来源、计算与数学正确性；区分实测、公开数据、仿真和假设。逐问提供有依据的建模选择、可解释结果、适当基准与独立验证（若无真实验证则诚实注明），检验合理参数变化、假设和情景下的稳定性及失效条件。结论不得超出证据；关键结论要能追溯到具体结果、图表或推导。
-- **表达**：摘要直接回答题目、突出方法、可核实的关键数值、结论和建议；每节能沿着“问题→假设→模型→结果→解释→决策”阅读。图表有真实信息、统一符号单位、交叉引用且适合快读；不靠术语堆砌或装饰掩盖论证空白。面向实际决策对象说明何时采用何种方案、代价和适用边界。
-- **分级诊断**（仅模拟）：S=有效参赛、基本应答；H=高于平均的合理建模，证据或深度尚有限；M=多个方面优秀、各问清楚、论证与验证完整；F=具备最终评审竞争力的突出思路及整体质量；O=综合卓越，洞察、证据与表达形成完整闭环。不可仅凭一项优势、论文外观或虚构分数上调等级。
-- **放行顺序**：先查诚信、数据、计算、规则与逐问完成度，再评价洞察、验证、结果解释和摘要；从陌生评委视角冷读，逐项列出能支持等级的正文证据与尚缺条件。若主要结论不成立或关键证据不可核验，不判为 O-ready。正式赛事严格遵守当届参赛、独立作业和 AI 使用及披露要求。
+## Component-by-component checks (all award levels)
 
-独立模拟评审先逐问给出证据位置、缺口、补强与验收方法，交付奖级倾向｜题目覆盖｜洞察｜证据｜表达｜关键不足与验收动作。正式赛事以[当届 COMAP 官方规则](https://contest.comap.com/undergraduate/contests/mcm/instructions.html)及[官方等级说明](https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=21)为准。
+| Component | Mandatory review question and checks |
+|---|---|
+| Summary sheet/title | Does the summary directly answer each task, identify exact models and strongest findings, and make defensible recommendations? Validate all numbers and claims against body, follow actual contest template, length and anonymity rules. |
+| Problem restatement/introduction | Identify precise variables, goals, actual constraints and audience. Explain real challenges; no boilerplate problem copy or assumption removing central difficulty. |
+| Assumptions/data/notation | Justify assumptions, cite legal/real sources, distinguish estimated and simulated data, verify units, dimensions and all important preprocessing. Define symbols before use. |
+| Model/solution | Check every task and submodel, rationale for choice, objective, constraints, equations/proofs and actual computational method. Verify outputs, feasibility and links among models. |
+| Validation and sensitivity | Test relevant baselines, edge/failure cases, parameter or structural assumptions; assess robustness, not merely generate more charts. Explicitly flag absence of independent validation. |
+| Results and interpretation | Check every numerical and theoretical finding against actual computation or proof, including denominators, uncertainty, units, trade-offs, negative results and scenario boundaries. Link conclusions and practical outputs to exact task asks. |
+| Conclusion/strengths/weaknesses | Answer all tasks with meaningful decisions/insights; explain strengths, limitations and when changes in conditions affect recommendations. Do not use a formal disclaimer as a substitute for analysis. |
+| Figures and tables | Verify each plotted value, table cell, label, unit, colorbar, legend, uncertainty, shape and panel; check arrow topology and scientific semantics, captions and crossrefs. Use readable, purposeful professional graphics; do not force pies, bars, complex 3D or framework diagrams where inapplicable. |
+| Notation/references/format | Verify each equation and bibliography item/citation. Check stable figure, table, equation and appendix references, display versus inline fractions, readable fonts/symbols, text/layout and all rendered pages. Check current contest PDF, page, team-ID anonymity, supplement and AI-use report rules, not journal formatting rules. |
+| Deliverables and reproducibility | Check each specified memo, letter, policy recommendation or forecast and ensure no missing task. Maintain traceable inputs/results and disclose actual AI use as required. |
+
+## Component-level progression
+
+| Component | S | H | M | F | O |
+|---|---|---|---|---|---|
+| Summary / problem | Basic approach/results | Most salient answers and sound problem understanding | Coherent quantified or precise answers to every requirement | Quickly communicates a standout approach and key findings | Immediately exposes the decisive problem insight, convincing results and why they matter |
+| Assumptions / methods | Actual executable model | Appropriate assumptions and defensible design | Well-justified connected models; task-fit reasoning | Strong, purposeful choice over competitive alternatives | Identifies and resolves the true limiting mechanism or constraint with elegant defensible modeling |
+| Validation / results | Basic output | Reasonable checks and plausible results | Sufficient relevant comparisons, robustness, correct interpretation | Convincing validation, explicit failure conditions, consistent evidence | Powerful evidence answers the central question, challenges alternatives and supports nuanced decisions |
+| Conclusion / decisions | Basic answer | Reasoned actionable response where required | Addresses all tasks and relevant scenarios | Clear impactful findings and trade-offs | Reveals non-obvious yet supported decisions or insights, with precise conditions and limitations |
+| Figures / tables / formatting | Clear truthful artifacts | Useful readable figures/tables | Coherent evidence narrative; crossrefs and formatting complete | Efficient, exemplary scientific presentation tied to findings | Figure/table choices sharpen the core insight; fast judge reading, high-quality precise presentation without gratuitous decoration |
+
+Never downgrade correctness, source integrity or contest compliance at lower award tiers. Use this table as qualitative progression, not minimum official obligations. Aesthetic differences alone do not justify a change in award.
+
+## Review report
+
+Separate actual flags, conditional award tendency, task coverage, insight, evidence and communication. For each individual artifact and component record location, Pass/Major/Minor/Not verified/N/A, exact problem, impact and minimum improvement/verification. First cold-read like an unfamiliar contest judge, then audit all relevant evidence. If independently reviewing multiple times, reviewers must each read the whole report, seal opinions, and preserve disagreements. O-ready is only an internal candidate with compelling evidence and no unresolved core blocker; never promise a result. When contest rules forbid outside assistance, do not provide prohibited support during the event. Official references: [current contest rules](https://contest.comap.com/undergraduate/contests/mcm/instructions.html), [COMAP award descriptions](https://www.comap.com/images/blog/MCM-ICM_InfoSession_1-2026.pdf#page=21).
