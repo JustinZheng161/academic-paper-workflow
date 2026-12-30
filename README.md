@@ -4,6 +4,10 @@
 
 A reader-first academic workflow for research design, evidence checks, manuscript writing, reproducible figures, simulated peer review, journal selection, revision, and archiving.
 
+## 全局规范与分级模式
+
+[分级模式总览](references/publication-profiles.md)：全局红线与交叉引用规范适用于所有模式；Nature/Science 主刊、SCI/SSCI 一至四区、中文核心、普刊、美赛各自校准。以目标期刊或赛事真实要求为依据，未讨论的分级细则不提前编造。
+
 ## 按任务开始
 
 让支持 Agent Skills 的助手读取 [SKILL.md](SKILL.md)，保留 `agents/`、`references/` 的相对路径。需要运行绘图示例时，再保留 `scripts/` 和 `examples/` 并安装依赖。
