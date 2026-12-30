@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def run(name, *args):
     return subprocess.run(
-        [sys.executable, str(ROOT/"scripts"/name), *map(str, args)],
+        [sys.executable, str((ROOT/"tests"/"support" if name in {"generate_chart_examples.py","draw_grouped_bars.py"} else ROOT/"scripts") / name), *map(str, args)],
         check=True, capture_output=True, text=True, timeout=90,
     )
 

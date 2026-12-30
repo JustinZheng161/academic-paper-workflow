@@ -1,5 +1,7 @@
 import argparse
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"scripts"))
 import numpy as np,csv
 import textwrap
 import matplotlib
@@ -8,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from figure_style import from_cli
 parser = argparse.ArgumentParser(description="Render the grouped bars and synthetic observations")
-parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[1] / "build" / "examples")
+parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[2] / "build" / "test-fixtures")
 parser.add_argument("--style",type=Path,help="project figure-style.json")
 args=parser.parse_args()
 style=from_cli(parser,args.style,width=100,aspect=100/79,body=8.1,axis=.7)

@@ -10,7 +10,7 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 
 ## 按任务开始
 
-让支持 Agent Skills 的助手读取 [SKILL.md](SKILL.md)，保留 `agents/`、`references/` 的相对路径。文档模式只需 SKILL.md、agents/ 与 references/；运行证据预检或绘图示例时再保留相应 scripts/，绘图需 examples/ 测试夹具及依赖。
+让支持 Agent Skills 的助手读取 [SKILL.md](SKILL.md)，保留 `agents/`、`references/` 的相对路径。文档模式只需 SKILL.md、agents/ 与 references/；运行证据预检时保留 scripts/；开发者运行测试时另保留 tests/ 和依赖。
 
 > 使用 academic-paper-workflow 检查引言和主图。先指出同行第一次阅读在哪一处断线，再列要核的证据。只检查，不改稿。
 
@@ -43,26 +43,15 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 
 凑不齐的证据和不能核实的信息要标明。准备稿件、内部审稿和归档都不等于获得投稿授权。正式投稿历史保存实际提交件、期刊决定和往来邮件，与内部模拟审稿分开。
 
-## 例图到成图：可运行的绘图示例
+## 质量检查（开发者）
 
-[参数说明](references/configured-rendering.md) · [配置模板](references/figure-style-template.json) · [参考 SVG](examples/reference-style/reference.svg) · [图形选型](references/figure-grammar.md)
-
-脚本通过 `--style` 读取配置，可改变实际输出的配色、字体、线宽和版宽。不自动识别例图；先看实际参考、提取参数，再用真实成图验收。回归测试检查 SVG、PDF、PNG 及配置变更前后数据是否保持一致；布局和学术表达仍需实际看图。测试只覆盖已有合成样图与证据链算术，不覆盖所有新增美赛/顶刊图型、真实研究证据、期刊路由或 Word/LaTeX 实际交叉引用。
+[绘图配置](references/configured-rendering.md) · [配置模板](references/figure-style-template.json) · [科研绘图规范](references/figures.md)
 
 ```bash
 python -m pip install -r requirements.txt
-python scripts/generate_chart_examples.py --output-dir build/examples
-python scripts/draw_grouped_bars.py --style examples/reference-style/figure-style.json --output-dir build/examples
 python -m unittest discover -s tests -v
 ```
 
-以下两步可选，需要 Inkscape：
+测试目录内的合成数据与图形只用于验证程序逻辑、配置生效及输出可读，不是论文范图或风格依据。脚本只检查所覆盖的技术条件，不保证实际稿件质量；按目标期刊/美赛模式、真实数据和认可参考图另行制图、逐页验收。可选的 `scripts/line_text_audit.py` 只提示部分 SVG 线字接触，不替代真实 PDF 校样（需 Inkscape）。
 
-```bash
-python scripts/render_reference_comparison.py --output build/comparison.png
-python scripts/line_text_audit.py build/examples/C02-Ternary-Scatter.svg build/overlap.png
-```
-
-线字检查只提示部分可编辑 SVG 文字与描边的接触，不替代按最终栏宽检查 PDF。
-
-[MIT 许可证](LICENSE)。公开仓库仅包含通用指南、代码、原创示意和合成数据，不含用户参考图、私有稿件、研究数据或期刊往来邮件。
+[MIT 许可证](LICENSE)。公开仓库仅包含通用指南、代码和必要的合成测试夹具，不含用户参考图、私有稿件、研究数据或期刊往来邮件。

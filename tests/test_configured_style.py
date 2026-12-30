@@ -34,7 +34,7 @@ def svg_has_font(text, size, family):
 
 class StyleTests(unittest.TestCase):
     def test_reference_to_grouped_bars_and_alternate_config(self):
-        fixture = ROOT / "examples" / "reference-style"
+        fixture = ROOT / "tests" / "fixtures" / "reference-style"
         config = json.loads((fixture/"figure-style.json").read_text())
         ref = (fixture/"reference.svg").read_text()
         palette = config["palette"]["semantic_colors"]
