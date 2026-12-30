@@ -45,7 +45,7 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 
 ## 例图到成图：可运行的绘图示例
 
-[参数说明](references/configured-rendering.md) · [配置模板](references/figure-style-template.json) · [并排成图和复核记录](examples/reference-style/visual-review.md) · [图形选型](references/chart-recipes.md)
+[参数说明](references/configured-rendering.md) · [配置模板](references/figure-style-template.json) · [参考 SVG](examples/reference-style/reference.svg) · [图形选型](references/figure-grammar.md)
 
 脚本通过 `--style` 读取配置，可改变实际输出的配色、字体、线宽和版宽。不自动识别例图；先看实际参考、提取参数，再用真实成图验收。回归测试检查 SVG、PDF、PNG 及配置变更前后数据是否保持一致；布局和学术表达仍需实际看图。
 
