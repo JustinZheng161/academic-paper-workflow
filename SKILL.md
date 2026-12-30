@@ -19,7 +19,7 @@ description: "面向学术研究全周期：选题与设计、证据核验、写
 
 ## 全局与分级模式（先选择再执行）
 
-先读[全局规范与分级写作模式](references/publication-profiles.md)：全局规则 → 独立的 Nature/Science 主刊、SCI/SSCI 中科院1–4区、中文核心、正规普刊或美赛 MCM/ICM；按目标选择并继承全局，不将主刊标准和美赛风格混用。未讨论的分级细则保留待完善。
+先读[全局规范与分级写作模式](references/publication-profiles.md)：全局规则 → 独立的 Nature/Science 主刊、SCI/SSCI 中科院1–4区、中文核心、正规普刊或美赛 MCM/ICM；按目标选择并继承全局，不将主刊标准和美赛风格混用。期刊分级审稿读[独立的期刊评审尺度](references/journal-review-levels.md)，美赛读[独立竞赛奖级评审](references/mcm-review.md)，两者不互换。其余未讨论的分级写作细则保留待完善。
 
 ## 按任务选择模块
 
