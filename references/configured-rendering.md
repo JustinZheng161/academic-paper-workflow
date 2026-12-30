@@ -22,6 +22,6 @@ python -m unittest discover -s tests -v
 | `layout.axes_bounds`、`layout.legend_y` | 分组柱图绘图区 `[左, 下, 宽, 高]` 与图例锚点，按画布比例 |
 | `axes.category_label_rotation`、`axes.category_label_wrap` | 分组柱图标签角度与换行字符数 |
 
-空值表示沿用默认；错拼字段、无效颜色、失配尺寸和不存在的字体会在绘图前报错。参考来源、偏离记录和模板中的部分布局参数由人工决定，不宣称自动继承；两个 `*-style-receipt.json` 文件列出有效设置、配置 SHA-256 和未消费的具体项目。示例负责证明接到配置后的真实效果，不能替代按不同论文的数据、版面和真实例图编写绘图代码。
+空值表示沿用默认；重复JSON键、错拼字段、无效颜色、失配尺寸和不存在的字体会在绘图前报错。参考来源、偏离记录和模板中的部分布局参数由人工决定，不宣称自动继承；两个 `*-style-receipt.json` 文件列出有效设置、配置 SHA-256 和未消费的具体项目。示例负责证明接到配置后的真实效果，不能替代按不同论文的数据、版面和真实例图编写绘图代码。
 
 使用[原创参考 SVG](../examples/reference-style/reference.svg)和[测试配置](../examples/reference-style/figure-style.json)执行并排渲染；示例为合成数据，不上传用户资产。输出图在本地 build 下生成，放大检查图例、分组标签、网格和误差线；[成图回归](../tests/test_configured_style.py)验证配置实际生效。测试检查 SVG 的实际字体、颜色和笔画，检查 PDF 的宽高和字体记录，检查 PNG 颜色像素，并比对配置变更前后 CSV 不变；自动检查不判定学术构图是否达标。

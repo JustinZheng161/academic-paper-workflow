@@ -113,3 +113,13 @@ class StyleTests(unittest.TestCase):
                         run("draw_grouped_bars.py","--style",f,"--output-dir",root/"bad")
                     self.assertIn(reason,err.exception.stderr)
                     self.assertFalse((root/"bad").exists())
+
+    def test_duplicate_style_json_key_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            cfg = root / "duplicate.json"
+            cfg.write_text('{"canvas":{"width_mm":50,"width_mm":110}}')
+            with self.assertRaises(subprocess.CalledProcessError) as err:
+                run("draw_grouped_bars.py","--style",cfg,"--output-dir",root/"bad")
+            self.assertIn("duplicate JSON key: width_mm", err.exception.stderr)
+            self.assertFalse((root/"bad").exists())

@@ -10,7 +10,7 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 
 ## 按任务开始
 
-让支持 Agent Skills 的助手读取 [SKILL.md](SKILL.md)，保留 `agents/`、`references/` 的相对路径。需要运行绘图示例时，再保留 `scripts/` 和 `examples/` 并安装依赖。
+让支持 Agent Skills 的助手读取 [SKILL.md](SKILL.md)，保留 `agents/`、`references/` 的相对路径。文档模式只需 SKILL.md、agents/ 与 references/；运行证据预检或绘图示例时再保留相应 scripts/，绘图需 examples/ 测试夹具及依赖。
 
 > 使用 academic-paper-workflow 检查引言和主图。先指出同行第一次阅读在哪一处断线，再列要核的证据。只检查，不改稿。
 
@@ -26,7 +26,7 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 | 画图、继承例图、检查实际成图 | [科研绘图](references/figures.md) · [例图继承](references/figure-style-inheritance.md) |
 | 冷读、模拟编辑初筛、独立审稿 | [独立审稿](references/review.md) · [编辑初筛](references/editorial-screen.md) |
 | 按范围、预算、收录和速度排序期刊 | [期刊选择](references/journal-selection.md) |
-| 准备投稿包、逐条返修或诊断拒稿 | [投稿与返修](references/research-lifecycle.md#p1期刊决策与正式反馈) · [真实反馈校准](references/external-review-calibration.md) |
+| 准备投稿包、逐条返修或诊断拒稿 | [投稿与返修](references/research-lifecycle.md#p1期刊决策与正式反馈) · [投稿包](references/research-lifecycle.md#p2投稿包和录用反馈) · [真实反馈校准](references/external-review-calibration.md) |
 | 检查 Word/PDF，区分当前稿、历史轮次和实际投稿件 | [手稿排版](references/format.md) · [项目与投稿归档](references/project-management.md) |
 
 ## 本地质量预检
@@ -47,7 +47,7 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 
 [参数说明](references/configured-rendering.md) · [配置模板](references/figure-style-template.json) · [参考 SVG](examples/reference-style/reference.svg) · [图形选型](references/figure-grammar.md)
 
-脚本通过 `--style` 读取配置，可改变实际输出的配色、字体、线宽和版宽。不自动识别例图；先看实际参考、提取参数，再用真实成图验收。回归测试检查 SVG、PDF、PNG 及配置变更前后数据是否保持一致；布局和学术表达仍需实际看图。
+脚本通过 `--style` 读取配置，可改变实际输出的配色、字体、线宽和版宽。不自动识别例图；先看实际参考、提取参数，再用真实成图验收。回归测试检查 SVG、PDF、PNG 及配置变更前后数据是否保持一致；布局和学术表达仍需实际看图。测试只覆盖已有合成样图与证据链算术，不覆盖所有新增美赛/顶刊图型、真实研究证据、期刊路由或 Word/LaTeX 实际交叉引用。
 
 ```bash
 python -m pip install -r requirements.txt

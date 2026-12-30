@@ -83,11 +83,19 @@ def csv_value(p, op, col):
         return aggregate / count if op == "mean" else aggregate
 
 
+def reject_duplicate_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        need(key not in result, f"duplicate JSON key: {key}")
+        result[key] = value
+    return result
+
+
 def check(manifest):
     manifest = manifest.resolve(strict=True)
     root = manifest.parent
     need(manifest.stat().st_size <= FILE_LIMIT, "manifest exceeds local limit")
-    m = json.loads(manifest.read_text(encoding="utf-8"))
+    m = json.loads(manifest.read_text(encoding="utf-8"), object_pairs_hook=reject_duplicate_keys)
     need(isinstance(m, dict) and m.get("schema") == "evidence-v1", "unsupported schema")
     files = indexed(m.get("files"), "files")
     claims = indexed(m.get("claims"), "claims")
@@ -105,6 +113,7 @@ def check(manifest):
         claim, file_id = item.get("claim"), item.get("file")
         need(claim in claims and file_id in files and files[file_id]["kind"] == "data",
              "check must name a known claim and data file")
+        need(claims[claim].get("verification") == "numeric", claim + ": checks require numeric verification")
         expected, tolerance = number(item.get("expected")), number(item.get("tolerance", "0"))
         need(tolerance >= 0, "negative tolerance")
         actual = csv_value(paths[file_id], item.get("op"), item.get("column"))

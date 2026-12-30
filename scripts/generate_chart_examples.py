@@ -15,7 +15,7 @@ from scipy.stats import gaussian_kde
 from figure_style import from_cli
 rng=np.random.default_rng(1422)
 parser = argparse.ArgumentParser(description="Render eight synthetic academic chart examples")
-parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent)
+parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[1] / "build" / "examples")
 parser.add_argument("--style",type=Path,help="project figure-style.json")
 args=parser.parse_args()
 style=from_cli(parser,args.style,width=106.68,aspect=4.2/4.0,body=8.2,axis=.8)
@@ -44,7 +44,7 @@ def save(f,name):
     for ext in ('svg','pdf','png'):
         metadata = {'Date': None} if ext == 'svg' else (
             {'CreationDate': None, 'ModDate': None} if ext == 'pdf' else None)
-        f.savefig(root/(name+'.'+ext), dpi=210, metadata=metadata)
+        f.savefig(root/(name+'.'+ext), dpi=300, metadata=metadata)
     plt.close(f)
 def tiles(ax,a,cmap,norm):
     y,x=a.shape; ax.pcolormesh(np.arange(x+1)-.5,np.arange(y+1)-.5,a,cmap=cmap,norm=norm,edgecolors='white',linewidth=.45)

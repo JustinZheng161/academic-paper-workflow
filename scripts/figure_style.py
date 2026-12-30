@@ -57,11 +57,20 @@ def _at(node,*path):
         node=node.get(k,{})
     return None if node == {} else node
 
+def reject_duplicate_keys(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key: {key}")
+        result[key] = value
+    return result
+
+
 class Style:
     def __init__(self, file, width, aspect, body, axis):
         raw = file.read_bytes() if file else None
         self.source_sha256 = hashlib.sha256(raw).hexdigest() if raw is not None else None
-        self.data = json.loads(raw) if raw is not None else {}
+        self.data = json.loads(raw, object_pairs_hook=reject_duplicate_keys) if raw is not None else {}
         _fields(self.data, SCHEMA)
         def read(*path, default):
             v = _at(self.data,*path)

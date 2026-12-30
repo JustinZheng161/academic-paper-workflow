@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from figure_style import from_cli
 parser = argparse.ArgumentParser(description="Render the grouped bars and synthetic observations")
-parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent)
+parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[1] / "build" / "examples")
 parser.add_argument("--style",type=Path,help="project figure-style.json")
 args=parser.parse_args()
 style=from_cli(parser,args.style,width=100,aspect=100/79,body=8.1,axis=.7)
@@ -47,6 +47,6 @@ fig.text(.033,.044,'Style study • synthetic observations • mean ± SD, n = 6
 for ext in ('svg','pdf','png'):
  metadata = {'Date': None} if ext == 'svg' else (
      {'CreationDate': None, 'ModDate': None} if ext == 'pdf' else None)
- fig.savefig(root/f'Grouped-Bars-Ref14.{ext}', dpi=225, metadata=metadata)
+ fig.savefig(root/f'Grouped-Bars-Ref14.{ext}', dpi=300, metadata=metadata)
 plt.close(fig)
 style.receipt(root,"grouped-bars",{"ink","muted","probe_1","probe_2","probe_3","probe_4","legend","note"})

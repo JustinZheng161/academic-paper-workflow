@@ -85,3 +85,14 @@ class EvidenceChecks(unittest.TestCase):
         self.m["files"].append(dict(self.m["files"][0]))
         with self.assertRaisesRegex(ValueError, "duplicate"):
             self.check()
+
+    def test_manual_claim_cannot_hide_numeric_checks(self):
+        self.m["claims"][0]["verification"] = "manual"
+        with self.assertRaisesRegex(ValueError, "checks require numeric verification"):
+            self.check()
+
+    def test_duplicate_json_key_rejected(self):
+        raw = json.dumps(self.m).replace('"op": "mean"', '"op": "exec", "op": "mean"')
+        self.manifest.write_text(raw, encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "duplicate JSON key: op"):
+            checker.check(self.manifest)
