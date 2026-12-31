@@ -21,6 +21,6 @@
 - 全局： [研究与证据](evidence.md)、[写作](writing.md)、[绘图](figures.md)、[手稿和交叉引用](format.md)、[独立审稿](review.md)、[学术质量](quality.md)、[项目管理](project-management.md)。
 - Nature/Science：阅读写作模块的“Nature / Science 主刊摘要”；绘图模块的顶刊图种、九类框架、神经架构与物理线路专节；先核实具体主刊规则。
 - 分区、中文核心与普刊：阅读[编辑初筛](editorial-screen.md)、[期刊选择](journal-selection.md)，按[分级期刊审稿标准](journal-review-levels.md)校准编辑与审稿人门槛；其余未讨论写作与制图细则留空，禁止捏造普遍分区标准。
-- 美赛：独立竞赛模式，读取绘图模块的数学建模竞赛专节；独立公开仓库可直接使用[美赛绘图专节](figures.md#数学建模竞赛风格融入学术图种库按场景选用不混淆刊规)，并核对[COMAP竞赛官方规则](https://www.contest.comap.com/undergraduate/contests/mcm/)。若另已安装 `mcm-icm-visualization`，可作补充，不是本仓依赖。按[独立美赛奖级与 O 奖核心标准](mcm-review.md)对标；后续细化写作、算法、建模与验证，不捏造官方奖级量化门槛。
+- 美赛：独立竞赛模式，读取绘图模块的数学建模竞赛专节；独立公开仓库可直接使用[美赛绘图专节](figures.md#数学建模竞赛风格融入学术图种库按场景选用不混淆刊规)，并核对[COMAP竞赛官方规则](https://www.contest.comap.com/undergraduate/contests/mcm/)。补充读取[美赛图形语法精选](mcm-plot-recipes.md)。若另已安装 `mcm-icm-visualization`，可作补充，不是本仓依赖。按[独立美赛奖级与 O 奖核心标准](mcm-review.md)对标；后续细化写作、算法、建模与验证，不捏造官方奖级量化门槛。
 
 更新规则时明确属于全局还是指定模式；全局规则只能提升或细化事实核验，不被分级模式放松。用户仅要求比较、学习或整理 Skills 时不得自动改动现有稿件或投稿版。

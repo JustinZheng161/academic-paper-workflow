@@ -33,6 +33,8 @@ description: "面向学术研究全周期：选题与设计、证据核验、写
 | 统计设计、报告及文件哈希与 CSV 复算 | [统计分析](references/statistical-analysis.md) · [机器预检](references/quality-automation.md) |
 | 改标题、摘要、引言、正文、结论或消除叙述断点 | [写作与语言](references/writing.md) |
 | 重画机制图、结果图、核对图注或嵌入矢量图 | [科研绘图](references/figures.md) |
+| 按图种匹配顶刊/认可样图、图版规划与紧凑排版迭代 | [科研图设计工作坊](references/figure-workshop.md) |
+| 美赛图种、数据关系与可复用绘制函数 | [美赛图形语法精选](references/mcm-plot-recipes.md) |
 | 从用户例图拆参数、建立配置、并排视觉验收 | [例图强制继承](references/figure-style-inheritance.md) |
 | 核对原始数据、代码和引用，复算结果 | [证据核验](references/evidence.md) |
 | 脱期刊模板、三线表、公式、字体、Word/PDF | [手稿排版](references/format.md) |
