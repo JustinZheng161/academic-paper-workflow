@@ -29,9 +29,9 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 | 准备投稿包、逐条返修或诊断拒稿 | [投稿与返修](references/research-lifecycle.md#p1期刊决策与正式反馈) · [投稿包](references/research-lifecycle.md#p2投稿包和录用反馈) · [真实反馈校准](references/external-review-calibration.md) |
 | 检查 Word/PDF，区分当前稿、历史轮次和实际投稿件 | [手稿排版](references/format.md) · [项目与投稿归档](references/project-management.md) |
 
-## 美赛图形风格图谱（维护者内部）
+## 美赛图形风格图谱
 
-[001–150 编号图册与逐图源代码](https://github.com/JustinZheng161/Research-Figure-Tools/tree/main/mcm-figure-atlas-001-150)：PDF 书签与源码目录编号一一对应。此入口指向有访问权限限制的私人图源库，不属于本仓 MIT 授权范围；需要仓库访问权限。
+[001–150 编号 PDF、源代码与可检索索引](mcm-figure-atlas-001-150/README.md)：图号、PDF书签、Python入口一一对应，Agent 可直接匿名下载。素材提供者确认有权再分发；第三方原素材的权属与本仓 MIT 自有代码区分，见[图谱权属说明](mcm-figure-atlas-001-150/RIGHTS.md)。仅用于绘图参考，示意数据不作科研证据。
 
 ## 本地质量预检
 
@@ -58,4 +58,4 @@ python -m unittest discover -s tests -v
 
 测试目录内的合成数据与图形只用于验证程序逻辑、配置生效及输出可读，不是论文范图或风格依据。脚本只检查所覆盖的技术条件，不保证实际稿件质量；按目标期刊/美赛模式、真实数据和认可参考图另行制图、逐页验收。可选的 `scripts/line_text_audit.py` 只提示部分 SVG 线字接触，不替代真实 PDF 校样（需 Inkscape）。
 
-[MIT 许可证](LICENSE)。公开仓库仅包含通用指南、代码和必要的合成测试夹具，不含用户参考图、私有稿件、研究数据或期刊往来邮件。
+[MIT 许可证](LICENSE)。公开仓库包含通用指南、自有代码、必要的合成测试夹具及经提供者授权再分发的绘图参考图谱；第三方原素材权属单独标注，不含私有稿件、研究数据或期刊往来邮件。
