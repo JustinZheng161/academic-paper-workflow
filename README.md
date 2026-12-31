@@ -29,6 +29,10 @@ A reader-first academic workflow for research design, evidence checks, manuscrip
 | 准备投稿包、逐条返修或诊断拒稿 | [投稿与返修](references/research-lifecycle.md#p1期刊决策与正式反馈) · [投稿包](references/research-lifecycle.md#p2投稿包和录用反馈) · [真实反馈校准](references/external-review-calibration.md) |
 | 检查 Word/PDF，区分当前稿、历史轮次和实际投稿件 | [手稿排版](references/format.md) · [项目与投稿归档](references/project-management.md) |
 
+## 美赛图形风格图谱（维护者内部）
+
+[001–150 编号图册与逐图源代码](https://github.com/JustinZheng161/Research-Figure-Tools/tree/main/mcm-figure-atlas-001-150)：PDF 书签与源码目录编号一一对应。此入口指向有访问权限限制的私人图源库，不属于本仓 MIT 授权范围；需要仓库访问权限。
+
 ## 本地质量预检
 
 [用法和验收边界](references/quality-automation.md)：用 Python 标准库核对证据清单、SHA-256 和声明的 CSV 比对。只检查已有文件和简单派生量，不运行用户脚本，不替代专业复核。
