@@ -9,7 +9,11 @@
     "original_source": "001/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/01_和弦关系图.py",
     "original_sha256": "9f2b7cab278a88f41c601a81a2f1f2dd4fc789dedfb8230a030568a0ad325c1b",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "002",
@@ -21,7 +25,11 @@
     "original_source": "002/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/02_多层环形热图.py",
     "original_sha256": "fd04c50e87aa80068384c340621c4420cc35bc2cc32d4379ff8cd3518e230d8e",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "003",
@@ -33,7 +41,11 @@
     "original_source": "003/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/03_环形云雨图.py",
     "original_sha256": "be82066907541b09420555ddd50a81329de8937b359a898dba4e9bcf5f07bc46",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "004",
@@ -45,7 +57,11 @@
     "original_source": "004/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/04_相关网络矩阵.py",
     "original_sha256": "12fac67a0299a59211aa202bc1bcbb24cdeb6c5ede9fb1f454ed295f0e32c756",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "005",
@@ -57,7 +73,11 @@
     "original_source": "005/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/05_三元组成图.py",
     "original_sha256": "8c74ca1b5ee7ee33781066119b1aa59fc2ceaef1d3f1ba8af395a1223eac66d3",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "006",
@@ -69,7 +89,11 @@
     "original_source": "006/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/06_双角热图与分层环.py",
     "original_sha256": "8edd263258a881a1ce1a33e454fd117f357a029fd0af95e0603225c09671966f",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "007",
@@ -81,7 +105,11 @@
     "original_source": "007/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/07_对角切分热图.py",
     "original_sha256": "b3a212ff349b7936a5a1dd71e7e2cbabb2e2faf0b713b558d34429eca5f51c2b",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "008",
@@ -93,7 +121,11 @@
     "original_source": "008/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/08_径向山脊图.py",
     "original_sha256": "816b2564670762ab9681bd75c53da2b4e79da0375b9a6d1bf3119cf2b81281c4",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "009",
@@ -105,7 +137,11 @@
     "original_source": "009/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/09_层级旭日图.py",
     "original_sha256": "9dec9eeee89df6869179754b16505dc6379279a77d5ed6733ce41494d1d41752",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "010",
@@ -117,7 +153,11 @@
     "original_source": "010/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/10_分组边际回归图.py",
     "original_sha256": "c75464b379cfc033bab5bcdac9193964b8ea1f38c14894af70aa36b1a0c7b2d9",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "011",
@@ -129,7 +169,11 @@
     "original_source": "011/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/11_分组置信椭圆图.py",
     "original_sha256": "7465b89e33b3a62b13b8551abda1d95bb2223b5d4817154c879a4f6d7e78be45",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "012",
@@ -141,7 +185,11 @@
     "original_source": "012/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/12_分面山脊散点图.py",
     "original_sha256": "6375f0843806fa2c1c11271645d33dfd58cd074c2f83cac411e8939259bd674c",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "013",
@@ -153,7 +201,11 @@
     "original_source": "013/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/13_三维曲面与投影.py",
     "original_sha256": "fc3560e8b697c7b62eb0641775f7f4eaecca269d97ba6dc06d940e502856b564",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "014",
@@ -165,7 +217,11 @@
     "original_source": "014/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/14_径向堆叠柱图.py",
     "original_sha256": "6e87f3893e43e293a6b64fc97365535eacafb1d6b2c6fddf2d61ef3f036a89f9",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "015",
@@ -177,7 +233,11 @@
     "original_source": "015/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/15_多面板云雨图.py",
     "original_sha256": "8d74745c783484c8ca287f52c7b27eb8c8a9943bf832a1b07374966fed0e8cfd",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "016",
@@ -189,7 +249,11 @@
     "original_source": "016/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/16_聚类树与热图.py",
     "original_sha256": "e03cfbbc9e9fe6d79bd14527facc7ff70eb044f368a913ce6f1f45bfc43324a1",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "017",
@@ -201,7 +265,11 @@
     "original_source": "017/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/17_多组相关椭圆矩阵.py",
     "original_sha256": "0d9ef0a0e3443d9c062c96dadace13b8626366b98d7a4b5b26754702aaa55c90",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "018",
@@ -213,7 +281,11 @@
     "original_source": "018/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/18_双侧镜像气泡图.py",
     "original_sha256": "ac4cf8570f9abcd944cead9105c56f8be035f3c8b2e74a458d30ad5cbe621c3a",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "019",
@@ -225,7 +297,11 @@
     "original_source": "019/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/19_扇形相关矩阵.py",
     "original_sha256": "009cff57e80849d3fd5785edf3d6ca142f5ce0a0aedf70e0ace9b3747a1737ea",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "020",
@@ -237,7 +313,11 @@
     "original_source": "020/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/20_三维密度山脊.py",
     "original_sha256": "dec4692c1883424586983ae06b778b1bbe3a058ae043593598a9b3b1a3d2af8d",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "021",
@@ -249,7 +329,11 @@
     "original_source": "021/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/21_六边形密度与边际图.py",
     "original_sha256": "3fd2bf617c874715ee537c855d83eb214dfd8a9ec058929e9c79f08e8d514677",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "022",
@@ -261,7 +345,11 @@
     "original_source": "022/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/22_分面区间预测图.py",
     "original_sha256": "662111864fae1b7fdd628a0352253a20a29a548093412bd9ce9f421252b20353",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "023",
@@ -273,7 +361,11 @@
     "original_source": "023/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/23_多组流场等高线.py",
     "original_sha256": "282c634ce86d353bac5a72f30ad2d2303d0fa26dda141d416fb8722faaabb7e5",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "024",
@@ -285,7 +377,11 @@
     "original_source": "024/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/24_轨迹与三面投影.py",
     "original_sha256": "704eb667253dc8d254f5ea9b588f709d0f0361962f3d5d662b3623bad7111d30",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "025",
@@ -297,7 +393,11 @@
     "original_source": "025/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/25_弧形网络图.py",
     "original_sha256": "0525e41073c81db54abe310a1407237e5785fe65c39545da13c4a7afc3192713",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "026",
@@ -309,7 +409,11 @@
     "original_source": "026/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/26_环形误差棒柱图.py",
     "original_sha256": "ca283fb6e74d42bb5811907ae703da5b8023c447ceb1533bc520084b6fd4fe12",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "027",
@@ -321,7 +425,11 @@
     "original_source": "027/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/27_多层平行坐标图.py",
     "original_sha256": "7579929d231035d222ce57d84e90edb78022f70c628f5805c230379472292755",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "028",
@@ -333,7 +441,11 @@
     "original_source": "028/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/28_双轴水文分面图.py",
     "original_sha256": "b6bbc3766594282104fbeb8d6792f66f4de3729748ec48041667860690739181",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "029",
@@ -345,7 +457,11 @@
     "original_source": "029/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/29_蜂群与贡献排序图.py",
     "original_sha256": "15c60e40abb9acf77d5baefea004fad3cbd5a1579125e6f7f968b3d22923ff70",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "030",
@@ -357,7 +473,11 @@
     "original_source": "030/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/30_分面模型校准图.py",
     "original_sha256": "9a8b4bdd2dd98d0325b5842921cc90d864669e49a1a899e2c876869465745a7c",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "031",
@@ -369,7 +489,11 @@
     "original_source": "031/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/31_分面双变量响应图.py",
     "original_sha256": "6fd376b8cf9def987cc5c9ef67e09084dfde8e8171468d43600eab8dded168e2",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "032",
@@ -381,7 +505,11 @@
     "original_source": "032/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/32_分组森林图.py",
     "original_sha256": "13b19e80da6bb9617734acb9d469943ab551023194a61e4c6c83619091c44bc0",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "033",
@@ -393,7 +521,11 @@
     "original_source": "033/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/33_环状分区流带图.py",
     "original_sha256": "6a6a673de6721a43011cb59ad00f84045c204c11adadeb107034c3584d0c6283",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "034",
@@ -405,7 +537,11 @@
     "original_source": "034/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/34_立体矩阵柱图.py",
     "original_sha256": "831480bd881febe7a0486ead1a84918af38e609da2936d8596d77d15a1deca97",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "035",
@@ -417,7 +553,11 @@
     "original_source": "035/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/35_分面概率密度图.py",
     "original_sha256": "eb5ede24fb61a7762f7a1c1e046f75677936ab267618b1b0ce1d519d7ee4c1d5",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "036",
@@ -429,7 +569,11 @@
     "original_source": "036/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化图片+代码汇总/36_分层环形关联图.py",
     "original_sha256": "bbcf454102df54e42a43694c7082c0a77dddb3a159bd91afb41c38e5313bcbca",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "037",
@@ -447,7 +591,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/01_旭日图/data.xlsx",
         "sha256": "96bae9a893a36b301bc327c0b4ba62310c342a0bb795509eccf917cfd7d9e02f"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "038",
@@ -465,7 +613,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/02_和弦图/data.xlsx",
         "sha256": "ee579e5c1525749a7df02666262cb8448d4b290c2a124533ec4df28df8a89599"
       }
-    ]
+    ],
+    "rerender_class": "handbook_image_fallback",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": true,
+    "independent_example": false
   },
   {
     "number": "039",
@@ -483,7 +635,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/03_三元散点图/data.xlsx",
         "sha256": "faef8184e9280cdfad05683132e636b7216c4ae3bef8609b9b62dcc5ef16840c"
       }
-    ]
+    ],
+    "rerender_class": "handbook_image_fallback",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": true,
+    "independent_example": false
   },
   {
     "number": "040",
@@ -495,7 +651,11 @@
     "original_source": "040/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/04_堆叠面积图/04.py",
     "original_sha256": "5506873773d3c61e475919373d0dd9c4d7d8feaa7e707cea8d07f1247f283f07",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "041",
@@ -513,7 +673,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/05_多层环形热图/data.xlsx",
         "sha256": "b4923f695212f74f44d9ce9f9dca248a2008053cec9b8ddad753b6ae33e62b9c"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "042",
@@ -531,7 +695,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/06_堆叠条形图与箱线图/data.xlsx",
         "sha256": "8869a0a9e8250ca2e286a3fd73ec89d4d571c979b0ee95c70f37fba328962e2e"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "043",
@@ -543,7 +711,11 @@
     "original_source": "043/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/07_百分比堆叠图/07.py",
     "original_sha256": "49a651c3986e9240ebba93caf981a9e84556007adcb4ab5a5038b712bb13fdfb",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "044",
@@ -561,7 +733,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/08_环形雨云图/Data.xlsx",
         "sha256": "23eb6c98571a729820ddd2010bac8dcabe030a4fde928a8cae2af2e309fd23ad"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "045",
@@ -579,7 +755,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/09_双向子弹图与环形图/Delta_Data.xlsx",
         "sha256": "dc8e028054ade4b468d0ed691b15cad869f9ae270470cc839bf7abb55eacba6d"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "046",
@@ -591,7 +771,11 @@
     "original_source": "046/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/10_南丁格尔玫瑰图/10.py",
     "original_sha256": "52581c68812cf8f6c40d628942532e2cedc5f8ffb2f7c9aaf701ee6764efd4e2",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "047",
@@ -609,7 +793,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/11_双三角热图与环形图/geodetector_data.xlsx",
         "sha256": "75c12e1edb3177f03f620d21ae0ffcdd26f087c88ee1181c61a6cb80c9e5af7b"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "048",
@@ -632,7 +820,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/12_Mantel 检验网络图/mantel_raw_data.xlsx",
         "sha256": "f9a423cd6f5470b04eccdd0e421ac2696813494af3335945dd869713ed56c59f"
       }
-    ]
+    ],
+    "rerender_class": "handbook_image_fallback",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": true,
+    "independent_example": false
   },
   {
     "number": "049",
@@ -644,7 +836,11 @@
     "original_source": "049/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/13_径向堆叠图/13.py",
     "original_sha256": "4e80816a156b3bb64293d43628e7c57789f6adbba1d0155c9cb86fbde6673b8f",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "050",
@@ -662,7 +858,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/14_SHAP 组合图/simulated_shap_data.xlsx",
         "sha256": "06b2012db09cf598236f403ac65fc93feba30a0063e96e17b8095a5fb906f62a"
       }
-    ]
+    ],
+    "rerender_class": "handbook_image_fallback",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": true,
+    "independent_example": false
   },
   {
     "number": "051",
@@ -674,7 +874,11 @@
     "original_source": "051/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/15_径向山脊图/15.py",
     "original_sha256": "60ee0e3290104a08467d7be149589d40899160dd031e798b48b1913597309f87",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "052",
@@ -686,7 +890,11 @@
     "original_source": "052/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/16_六边形分箱回归图/16.py",
     "original_sha256": "4cf5189b7c83cf636c39c5e1b17ff730f41ae21d7b31fc8e52dd507952ba15d0",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "053",
@@ -698,7 +906,11 @@
     "original_source": "053/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/17_三维曲面图/17.py",
     "original_sha256": "36ab4f7b56f798bc119c53ab12a89abd7e71a7c647d4b03981e0bb1fb12cf6b0",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "054",
@@ -710,7 +922,11 @@
     "original_source": "054/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本1/Python/18_龙卷风图/18.py",
     "original_sha256": "8cde7e01bd863922f1acc0001e0bc2598e41d55342d22d7fe8b50ebbd74cc99f",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "055",
@@ -728,7 +944,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/02_扇形相关矩阵/correlation_data.xlsx",
         "sha256": "50012948147bfc9ca94e285a7f78fe4b4e2e837a56d10e2fc17ea8a94f3db5bd"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "056",
@@ -746,7 +966,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/03_对角分割热图/simulation_data.xlsx",
         "sha256": "840e20ebccd70c76cf2b18f76a71b1f6e83c24b967dd14dca2fcad9b02d596e2"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "057",
@@ -758,7 +982,11 @@
     "original_source": "057/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/04_相关性热图/04.py",
     "original_sha256": "c25e95f5f2576e10768bf528c4661dd50ed50e3b749bad9f46bfa29e4bebb866",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "058",
@@ -781,7 +1009,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/06_冗余分析双标图/rda_analysis_results.xlsx",
         "sha256": "d767a93752ac66dd3f9874d707663326acba3d5ce4c499acbb6589f8956441b9"
       }
-    ]
+    ],
+    "rerender_class": "handbook_image_fallback",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": true,
+    "independent_example": false
   },
   {
     "number": "059",
@@ -793,7 +1025,11 @@
     "original_source": "059/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/07_气泡矩阵图/07.py",
     "original_sha256": "a838cc5b89cef820f0b9b62faaad256cc7c74edd4657b3cdd8ce8d797fb537ca",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "060",
@@ -805,7 +1041,11 @@
     "original_source": "060/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/10_相关椭圆矩阵/10.py",
     "original_sha256": "0bb0b74e4c9d55c53a8664feb301ed32ec88d748e95b34d9a28682a625f48dc7",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "061",
@@ -817,7 +1057,11 @@
     "original_source": "061/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/13_双三角热图/13.py",
     "original_sha256": "87ae2ac7d2be9a36623af01899711a79eef458f91adbac70797b951e24e6dfd6",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "062",
@@ -829,7 +1073,11 @@
     "original_source": "062/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/16_二维核密度图/16.py",
     "original_sha256": "a187b8e52ea90392c979e5cdd6e9401c562bb5170449db591318f5f22dcc3b0d",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "063",
@@ -841,7 +1089,11 @@
     "original_source": "063/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/17_泰勒图/17.py",
     "original_sha256": "28e47b41dd666c103ad889180cd7cb027f921f357d4d68b6a57269f4b249368f",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "064",
@@ -853,7 +1105,11 @@
     "original_source": "064/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本2/Python/18_帕累托前沿图/18.py",
     "original_sha256": "d4135020b19b8cccc55c1fc8a8078beafbdb9f89bfd6ef213b6ac1e10233551d",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "065",
@@ -871,7 +1127,11 @@
         "zip_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/02_山脊图与回归散点图/data.xlsx",
         "sha256": "f0857779bb0d524a3dd3e112ce3fca4335a948c1572ff341ea7c0d52bb674e4a"
       }
-    ]
+    ],
+    "rerender_class": "external_workbook_required",
+    "requires_external_workbook": true,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "066",
@@ -883,7 +1143,11 @@
     "original_source": "066/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/04_直方密度图/04.py",
     "original_sha256": "03df349c458d12e056719fab8ee8351d561416255601be9d1e13fbbe71902eb3",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "067",
@@ -895,7 +1159,11 @@
     "original_source": "067/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/07_经验分布图/07.py",
     "original_sha256": "138588b0dfb65df7cecceeb7b39ae6d2b0b5cf68c083dd2508220761aa5c4f97",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "068",
@@ -907,7 +1175,11 @@
     "original_source": "068/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/10_小提琴箱线图/10.py",
     "original_sha256": "f5d40aa455a4ef4d517244a3f5f21164993399f4670ed0aea6004ae48054dcd2",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "069",
@@ -919,7 +1191,11 @@
     "original_source": "069/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/13_雨云图/13.py",
     "original_sha256": "79c82b892c8e919b743b75b07d4ed2ac729d969a3ed6b1e86622bcfa44c71125",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "070",
@@ -931,7 +1207,11 @@
     "original_source": "070/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/17_区间带图/17.py",
     "original_sha256": "9c5a4f44f48523ef4ae3ce9e6a245843a7dbc9075a1c2b684b86bbe9870e7216",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "071",
@@ -943,7 +1223,11 @@
     "original_source": "071/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本3/Python/18_ROC 曲线/18.py",
     "original_sha256": "eb0d87de3a389cb57b7da72bb3bf9ed423bec39f67020e448639bf0abc1be283",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "072",
@@ -955,7 +1239,11 @@
     "original_source": "072/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本4/Python/07_残差散点图/07.py",
     "original_sha256": "30e89482fa691084ca5bbbe5d6076789ef43c18c75f8a422b49d5c2fe099f7bb",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "073",
@@ -967,7 +1255,11 @@
     "original_source": "073/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本4/Python/10_一致性分析图/10.py",
     "original_sha256": "689dd0dc6e056734b09bc00ca48ef8ca88af286784c7d41d3e6cedd6bba9ef79",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "074",
@@ -979,7 +1271,11 @@
     "original_source": "074/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本4/Python/16_等高线图/16.py",
     "original_sha256": "89f855bfeb3fcf3baac1ef6de9357d4d4d637f3da9e324af18851c6b48f82c80",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "075",
@@ -991,7 +1287,11 @@
     "original_source": "075/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本4/Python/18_平行坐标图/18.py",
     "original_sha256": "be850bfbe468288634e92c2754962e955367c0205f6aa73bc6fd7879967a7174",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "076",
@@ -1003,7 +1303,11 @@
     "original_source": "076/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本6/Python/04_折线图/04.py",
     "original_sha256": "1e31802e10536472e244db9c5a620bb6fe3382ac5b8b8b424c67916832c9f2d6",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "077",
@@ -1015,7 +1319,11 @@
     "original_source": "077/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本6/Python/10_双色差值图/10.py",
     "original_sha256": "b7394f043c82012c50d64603b171f1cb2bf2a53441958967e2125716a1f33e7f",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "078",
@@ -1027,7 +1335,11 @@
     "original_source": "078/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本6/Python/13_双轴组合图/13.py",
     "original_sha256": "511b3f6aecc9d5940f3b65c1037a724c12b815ef45d220b232d7e2b5c5d9c8a7",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "079",
@@ -1039,7 +1351,11 @@
     "original_source": "079/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本7/Python/04_混淆矩阵/04.py",
     "original_sha256": "6ed99ec2b06dee45e977de7a583327b81493e34a7a9ca3d8e6d0d744e0a4fe0a",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "080",
@@ -1051,7 +1367,11 @@
     "original_source": "080/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本7/Python/10_精确率召回率曲线/10.py",
     "original_sha256": "dc5dd784e3da6745910bc2646581c21ade48efae2831373ee061e0cb27f3b295",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "081",
@@ -1063,7 +1383,11 @@
     "original_source": "081/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本7/Python/13_校准曲线/13.py",
     "original_sha256": "c7ea54c446d9e6de810539e42f6f94227b79ad81156b4267acfd7846788b6beb",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "082",
@@ -1075,7 +1399,11 @@
     "original_source": "082/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本8/Python/04_分组柱状图/04.py",
     "original_sha256": "88bf88a0ccb19d0b3d9dcee1c2cacf2422132555d95df81cd7ffe283df937000",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "083",
@@ -1087,7 +1415,11 @@
     "original_source": "083/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本8/Python/07_哑铃图/07.py",
     "original_sha256": "16256d3696a41ee067c91c5a0d87663208596756911ce58ed73c8af93f19e71d",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "084",
@@ -1099,7 +1431,11 @@
     "original_source": "084/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本8/Python/13_雷达图/13.py",
     "original_sha256": "a73625d52f4b6161a384c5f52858b51b4684c163fabcbd8cfbaf5746c7157c8c",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "085",
@@ -1111,7 +1447,11 @@
     "original_source": "085/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本8/Python/17_收敛曲线/17.py",
     "original_sha256": "bd9d8bd779b5546a66d7e8825bdd788bcde2841c2faee3f9ab784fb8494882ab",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "086",
@@ -1123,7 +1463,11 @@
     "original_source": "086/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本9/Python/04_边缘分布散点图/04.py",
     "original_sha256": "5fdba4d94af0906a863a50926aa205ba8b089bcee98388129edd0caa6b3368b5",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "087",
@@ -1135,7 +1479,11 @@
     "original_source": "087/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本9/Python/07_协方差椭圆图/07.py",
     "original_sha256": "dba86b6b5d5b97f79a29e1b9779f161aec2a5cbec70c3095d41f1793c230326a",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "088",
@@ -1147,7 +1495,11 @@
     "original_source": "088/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本9/Python/13_三元图/13.py",
     "original_sha256": "49576b3744a7cc81aa1be77c8e8851e9b858e07d69044b74f2f53f5ecab626f1",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "089",
@@ -1159,7 +1511,11 @@
     "original_source": "089/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本10/Python/04_森林图/04.py",
     "original_sha256": "1e5c8a9702591f147ae90653f7e37405aa8dc8f034b3a30231e90f60493f018e",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "090",
@@ -1171,7 +1527,11 @@
     "original_source": "090/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本10/Python/07_分位数图/07.py",
     "original_sha256": "2d8457f9f199c4d17231872ec12f71a993c9bf5bbdc2a6455815d68f50a1bdff",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "091",
@@ -1183,7 +1543,11 @@
     "original_source": "091/original.py",
     "source_member": "美赛O奖美图可视化代码大全/美赛O奖可视化手册+代码汇总/版本10/Python/13_自助法分布图/13.py",
     "original_sha256": "417841ec44c6c4fe040c8631a8f9d6ad09c199fcac08f215244ed9a7fd0590f8",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "generated_no_workbook_listed",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": false
   },
   {
     "number": "092",
@@ -1195,7 +1559,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 15",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "093",
@@ -1207,7 +1575,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 16",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "094",
@@ -1219,7 +1591,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 52",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "095",
@@ -1231,7 +1607,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 57",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "096",
@@ -1243,7 +1623,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 63",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "097",
@@ -1255,7 +1639,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 71",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "098",
@@ -1267,7 +1655,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 80",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "099",
@@ -1279,7 +1671,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 81",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "100",
@@ -1291,7 +1687,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 82",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "101",
@@ -1303,7 +1703,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 83",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "102",
@@ -1315,7 +1719,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 84",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "103",
@@ -1327,7 +1735,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 85",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "104",
@@ -1339,7 +1751,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 86",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "105",
@@ -1351,7 +1767,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 87",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "106",
@@ -1363,7 +1783,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 88",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "107",
@@ -1375,7 +1799,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 89",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "108",
@@ -1387,7 +1815,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 90",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "109",
@@ -1399,7 +1831,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 91",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "110",
@@ -1411,7 +1847,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 92",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "111",
@@ -1423,7 +1863,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 93",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "112",
@@ -1435,7 +1879,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 94",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "113",
@@ -1447,7 +1895,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 95",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "114",
@@ -1459,7 +1911,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 96",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "115",
@@ -1471,7 +1927,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 97",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "116",
@@ -1483,7 +1943,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 98",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "117",
@@ -1495,7 +1959,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 99",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "118",
@@ -1507,7 +1975,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 100",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "119",
@@ -1519,7 +1991,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 101",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "120",
@@ -1531,7 +2007,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 102",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "121",
@@ -1543,7 +2023,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 103",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "122",
@@ -1555,7 +2039,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 104",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "123",
@@ -1567,7 +2055,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 105",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "124",
@@ -1579,7 +2071,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 106",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "125",
@@ -1591,7 +2087,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 107",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "126",
@@ -1603,7 +2103,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 108",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "127",
@@ -1615,7 +2119,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 109",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "128",
@@ -1627,7 +2135,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 110",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "129",
@@ -1639,7 +2151,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 111",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "130",
@@ -1651,7 +2167,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 112",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "131",
@@ -1663,7 +2183,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 113",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "132",
@@ -1675,7 +2199,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 114",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "133",
@@ -1687,7 +2215,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 115",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "134",
@@ -1699,7 +2231,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 116",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "135",
@@ -1711,7 +2247,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 117",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "136",
@@ -1723,7 +2263,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 118",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "137",
@@ -1735,7 +2279,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 119",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "138",
@@ -1747,7 +2295,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 120",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "139",
@@ -1759,7 +2311,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 121",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "140",
@@ -1771,7 +2327,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 122",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "141",
@@ -1783,7 +2343,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 123",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "142",
@@ -1795,7 +2359,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 124",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "143",
@@ -1807,7 +2375,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 125",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "144",
@@ -1819,7 +2391,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 126",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "145",
@@ -1831,7 +2407,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 127",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "146",
@@ -1843,7 +2423,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 128",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "147",
@@ -1855,7 +2439,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 129",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "148",
@@ -1867,7 +2455,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 130",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "149",
@@ -1879,7 +2471,11 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 131",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   },
   {
     "number": "150",
@@ -1891,6 +2487,10 @@
     "original_source": "shared/atlas_generator.py",
     "source_member": "共享图册项目原编号 132",
     "original_sha256": "",
-    "data_dependencies": []
+    "data_dependencies": [],
+    "rerender_class": "independent_example",
+    "requires_external_workbook": false,
+    "handbook_image_fallback": false,
+    "independent_example": true
   }
 ]
